@@ -7,10 +7,11 @@ An end-to-end data analytics and business intelligence project built using **Pyt
 ## Dashboard Previews
 
 ### 1. Executive Sales & Profitability Overview
-![Executive Overview](images/executive_overview.png)
+<img width="1163" height="653" alt="Screenshot 2026-12-17 085946" src="https://github.com/user-attachments/assets/947b9669-fbf3-4e96-992a-ad0656d36fc5" />
+
 
 ### 2. Product Loss & Discount Impact Analysis
-![Profitability Drivers](images/profitability_analysis.png)
+<img width="1171" height="652" alt="Screenshot 2026-12-17 085957" src="https://github.com/user-attachments/assets/099e026d-b75f-48ac-a311-53feb74763ed" />
 
 ---
 
