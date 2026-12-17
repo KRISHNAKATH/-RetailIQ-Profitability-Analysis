@@ -25,7 +25,7 @@ While overall retail revenue reached **\$2.30M** with a **\$286K** net profit (*
    - Standardized column schemas, removed duplicate records, and validated `Order_Date` and `Ship_Date` timelines.
    - Engineered analytical features including `Profit_Margin_%`, `Shipping_Days`, and `Order_Year`.
 2. **Structured Querying (`SQL / SQLite`)**
-   - Loaded the cleaned dataset into a relational SQLite database (`retail_iq.db`) to run business queries on loss-making sub-categories, discount tiers, and regional margins.
+   - Loaded the cleaned dataset into a local SQLite database (`retail_iq.db`) directly within the analysis notebook to run structured SQL queries on loss-making sub-categories, discount tiers, and regional margins.
 3. **Data Modeling & Visualization (`Power BI / DAX`)**
    - Built a dedicated, chronologically sorted `Date Table` linked to `Order_Date`.
    - Created dynamic DAX measures (`Total Sales`, `Total Profit`, `Profit Margin %`, `Total Orders`, and `Loss-Making Orders`) powering a 2-page interactive dashboard.
@@ -51,9 +51,7 @@ RetailIQ-Profitability-Analysis/
 │   ├── raw_superstore.csv           # Original retail sales dataset
 │   └── cleaned_retail_data.csv      # Cleaned & feature-engineered dataset
 ├── notebooks/
-│   └── 01_data_cleaning_eda.ipynb   # Python cleaning, feature engineering & SQL execution
-├── sql/
-│   └── 02_business_queries.sql      # Standalone SQL queries for business KPIs
+│   └── 01_data_cleaning_eda.ipynb   # End-to-end Python cleaning, feature engineering & SQLite queries
 ├── powerbi/
 │   └── RetailIQ_Dashboard.pbix      # Interactive Power BI report file
 ├── images/
@@ -65,6 +63,5 @@ RetailIQ-Profitability-Analysis/
 ---
 
 ## How to Run This Project
-1. **Python & SQL:** Open `notebooks/01_data_cleaning_eda.ipynb` in Jupyter Notebook or VS Code and run all cells to generate `cleaned_retail_data.csv` and `retail_iq.db`.
-2. **SQL Queries:** Inspect `sql/02_business_queries.sql` to view the standalone SQL aggregations used for profitability and discount analysis.
-3. **Power BI:** Open `powerbi/RetailIQ_Dashboard.pbix` in **Power BI Desktop** to explore the interactive slicers (`Year`, `Category`) and drill down into product-level margins.
+1. **Python & SQL Pipeline:** Open `notebooks/01_data_cleaning_eda.ipynb` in Jupyter Notebook or VS Code and run all cells to clean the raw data, generate `cleaned_retail_data.csv`, populate `retail_iq.db`, and execute the SQLite business queries.
+2. **Power BI Dashboard:** Open `powerbi/RetailIQ_Dashboard.pbix` in **Power BI Desktop** to explore the interactive slicers (`Year`, `Category`) and drill down into product-level margins.
